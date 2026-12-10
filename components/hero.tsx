@@ -1,7 +1,8 @@
 import Image from 'next/image'
-import { CalendarDays, MapPin, Users } from 'lucide-react'
+import { CalendarDays, MapPin, Mic, Users } from 'lucide-react'
 
 const facts = [
+  { icon: Mic, label: 'Speaker: Topaz' },
   { icon: CalendarDays, label: 'Saturday, 13 March 2027' },
   { icon: MapPin, label: 'City Youth Innovation Hub' },
   { icon: Users, label: 'Ages 15–24 · Free entry' },
